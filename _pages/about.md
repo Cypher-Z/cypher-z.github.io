@@ -39,7 +39,13 @@ I also welcome academic collaborations in any form—please don’t hesitate to 
 
 (*: Equal Contribution; #: Corresponding Author)
 
+## 2027
+- [Looping the Core: Exploiting GTP-U Forwarding Semantics in Cellular Networks].Yaru Yang, **Yiming Zhang**, Tao Wan, Bo Zhou, Haixin Duan, Liqian Hao, Xiaofeng Zheng, Guixin Pan. **NDSS 2027** (CCF-A, Big4).
+- [Standards-to-Surface: A Comprehensive Evaluation of Windows Code-Signing (Non)Compliance]. Hanqing Zhao, **Yiming Zhang**, Lingyun Ying, Zi-Quan You, Baojun Liu, Haixin Duan, Shuhao Zhang, Huquan Jin. **NDSS 2027** (CCF-A, Big4).
+
 ## 2026
+- [One Click to Leak: Characterizing the Real-World Usage and Threat Impact of MNO-based Single Sign-On Websites]. Jiasheng Huang, Mingxuan Liu, Pei Chen, Baojun Liu, **Yiming Zhang**, Geng Hong, Zhenrui Zhang, Hai Yang, Haixin Duan, Hui Jiang. **CCS 2026** (CCF-A, Big4).
+- [Unintended Revelations and Risks: Understanding Cellular DNS Leakage on the Public Internet]. **Yiming Zhang**, Hang Zhou, Tao Wan, Haixin Duan, Liqian Hao, Baojun Liu, Chaoyi Lu, Jingying Zhou. **ACM IMC 2026** (CCF-B).
 - [H3Act: Automated Measuring Semantic Conversion Anomalies of HTTP/3-to-HTTP/1.1 Translation in CDNs]. Qihang Peng, Siyuan Tian, Yongxin Qiu, Jinyang Huang, Yaru Yang, Xiang Li, Jia Zhang, **Yiming Zhang**, Haixin Duan, Yunsenxiao Lin, Shugen Chen, Liqun Yang. **USENIX Security 2026** (CCF-A, Big4).
 - [Cracks in the Walled Garden: Dissecting the Gray-Market of Unauthorized iOS App Distribution via Ad Hoc Sideloading](files/usenix26-ios.pdf) Yijing Liu, **Yiming Zhang**, Baojun Liu, Haixin Duan. **USENIX Security 2026** (CCF-A, Big4).
 - [Understanding the Status and Strategies of the Code Signing Abuse Ecosystem](files/ndss26-codesign.pdf). Hanqing Zhao, **Yiming Zhang#**, Lingyun Ying#, Mingming Zhang, Baojun Liu,Haixin Duan, Zi-Quan You, Shuhao Zhang. **NDSS 2026** (CCF-A, Big4).
